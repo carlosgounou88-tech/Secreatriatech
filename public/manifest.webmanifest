@@ -1,0 +1,9 @@
+{
+  "name": "Secrétariatech",
+  "short_name": "Secrétariatech",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f6",
+  "theme_color": "#2f5b51",
+  "icons": []
+}
